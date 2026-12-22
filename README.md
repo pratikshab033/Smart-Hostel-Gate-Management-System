@@ -1,6 +1,6 @@
 ## User Stories
 
-1. **US-1:
+1. **US-1:**
    *As an authorized user, I want to log in securely so that I can access the system according to my role.*
 
 2. **US-2:**
